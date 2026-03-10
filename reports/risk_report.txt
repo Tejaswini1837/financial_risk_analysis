@@ -1,0 +1,40 @@
+
+STOCK MARKET RISK ANALYSIS REPORT
+---------------------------------
+
+Analyzed Companies:
+- Apple (AAPL)
+- Tesla (TSLA)
+- Microsoft (MSFT)
+
+Volatility (Risk Level):
+Ticker
+AAPL    0.019956
+MSFT    0.019211
+TSLA    0.042320
+dtype: float64
+
+Sharpe Ratio:
+Ticker
+AAPL   -0.441874
+MSFT   -0.469104
+TSLA   -0.165466
+dtype: float64
+
+Value at Risk (95% confidence):
+Ticker
+AAPL   -0.030124
+MSFT   -0.028580
+TSLA   -0.062812
+Name: 0.05, dtype: float64
+
+Portfolio Volatility:
+0.02293521223732423
+
+Observations:
+- Higher volatility indicates higher investment risk.
+- Sharpe ratio evaluates risk-adjusted returns.
+- Value at Risk estimates potential downside losses.
+- Portfolio analysis helps measure overall investment risk.
+
+Analysis Completed Successfully.
